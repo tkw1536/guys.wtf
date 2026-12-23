@@ -8,11 +8,9 @@ const project: Project = {
     git: "https://github.com/tkw1536/u.guys.wtf",
     implementation: {
         language: "typescript",
-        framework: "nextjs",
+        framework: "vite",
         features: {
-            usingShared: false,
             darkmode: false,
-            env: false,
         },
     },
     deployment: {
