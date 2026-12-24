@@ -5,21 +5,21 @@ export default function Document() {
   return (
     <Html lang="en">
       <Head>
-          <link rel="me" href="https://github.com/tkw1536" />
-          <link rel="me" href="https://mastodon.social/@tkw01536" />
+        <link rel="me" href="https://github.com/tkw1536" />
+        <link rel="me" href="https://mastodon.social/@tkw01536" />
       </Head>
       <body className="latex-dark-auto">
         <main>
-            <Main />
+          <Main />
         </main>
         <footer>
-            <p>
-                This page is powered by <a href="https://nextjs.org/" rel="noopener noreferrer">NEXT.js</a> and <a href="https://github.com/davidrzs/latexcss" rel="noopener noreferrer">latex.css</a>. &nbsp;
-                <ClientSideScript src="https://inform.everyone.wtf/legal.min.js" data-site-id={process.env.NEXT_ENV_PUBLIC_TRACKING_ID} />
-            </p>
-            <p className="cat">
-                Also sorry Majorka for constantly polluting your GitHub feed.
-            </p>
+          <p>
+            This page is powered by <a href="https://nextjs.org/" rel="noopener noreferrer">NEXT.js</a> and <a href="https://github.com/davidrzs/latexcss" rel="noopener noreferrer">latex.css</a>. &nbsp;
+            <ClientSideScript src="https://inform.everyone.wtf/legal.min.js" />
+          </p>
+          <p className="cat">
+            Also sorry Majorka for constantly polluting your GitHub feed.
+          </p>
         </footer>
         <NextScript />
       </body>
