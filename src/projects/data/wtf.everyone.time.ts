@@ -18,7 +18,6 @@ const project: Project = {
         domain: "time.everyone.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: true,
     },
     display: {
         tag: "index",

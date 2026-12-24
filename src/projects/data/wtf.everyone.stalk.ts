@@ -15,7 +15,6 @@ const project: Project = {
         domain: "stalk.everyone.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: false,
     },
     display: {
         tag: "legacy",

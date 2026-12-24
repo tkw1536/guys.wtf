@@ -16,7 +16,6 @@ const project: Project = {
         domain: "trap.everyone.wtf",
         kind: "docker",
         provider: "hetzner",
-        tracking: false,
     },
     display: {
         tag: "technical",

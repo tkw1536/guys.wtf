@@ -14,7 +14,6 @@ const project: Project = {
         domain: "googlechat.everyone.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: true,
     },
     display: {
         tag: "index",

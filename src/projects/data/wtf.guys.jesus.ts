@@ -15,7 +15,6 @@ const project: Project = {
         domain: "jesus.guys.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: true,
     },
     display: {
         tag: "index",

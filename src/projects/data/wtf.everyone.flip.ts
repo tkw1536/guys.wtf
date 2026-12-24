@@ -19,7 +19,6 @@ const project: Project = {
         domain: "flip.everyone.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: true,
     },
     display: {
         tag: "index",

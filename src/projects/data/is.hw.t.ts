@@ -15,7 +15,6 @@ const project: Project = {
         domain: "t.hw.is",
         kind: "docker",
         provider: "hetzner",
-        tracking: true,
     },
     display: {
         tag: "index",

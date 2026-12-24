@@ -15,7 +15,6 @@ const project: Project = {
         domain: "hue.everyone.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: false,
     },
     display: {
         tag: "technical",

@@ -4,7 +4,7 @@
  */
 export type Project = {
     _version: 1, // version of this project schema
- 
+
     name: string; // name of the project
     description: string; // long form description of the project
     git?: string; // https:// url to github project
@@ -24,10 +24,10 @@ export type Project = {
 // 3: releases (future work, allow multiple)
 
 /** a project with an id */
-export type ProjectWithID = Project & {id: string}
+export type ProjectWithID = Project & { id: string }
 
 /** A project that is displayed */
-export type DisplayedProject<Name extends string> = ProjectWithID & {display: Display<Name>}
+export type DisplayedProject<Name extends string> = ProjectWithID & { display: Display<Name> }
 
 /**
  * Implementation describes the implementation of the project
@@ -36,7 +36,7 @@ type Implementation = (
     ImplementationDeployment |
     ImplementationStaticHTML | ImplementationJekyll |
     ImplementationNext | ImplementationVite |
-    ImplementationGo | 
+    ImplementationGo |
     ImplementationDjango | ImplementationBottle
     | ImplementationJavaScript
 ) & {
@@ -92,7 +92,7 @@ type ImplementationVite = {
     framework: "vite",
     features: {
         darkmode: boolean;
-    }, 
+    },
 }
 
 type ImplementationBottle = {
@@ -116,7 +116,7 @@ type Releases = {
         arch: string[]; // list of docker architectures
         auto: boolean; // is it automatically built for each commit
         tags: boolean; // are releases automatically made available as versioning tags
-        
+
         features?: Partial<{
             limited_user: boolean; // is the docker image running as a limited user 
         }>
@@ -128,7 +128,6 @@ type Releases = {
  */
 type Deployment = {
     domain: string; // url the deployment can be found at
-    tracking?: boolean; // is it tracked?
     kind: DeploymentKind;
     provider: DeploymentProvider;
 }

@@ -18,7 +18,6 @@ const project: Project = {
         domain: "pay.mexican.guys.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: false,
     },
     display: {
         tag: "legacy",

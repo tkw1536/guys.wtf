@@ -15,7 +15,6 @@ const project: Project = {
         domain: "faceless.everyone.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: true,
     },
     display: {
         tag: "index",

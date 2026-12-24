@@ -13,7 +13,6 @@ const project: Project = {
         domain: "local6.guys.wtf",
         kind: "dns",
         provider: "namecheap",
-        tracking: false,
     },
     display: {
         tag: "technical",

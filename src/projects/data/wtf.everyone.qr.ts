@@ -18,7 +18,6 @@ const project: Project = {
         domain: "qr.everyone.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: true,
     },
     display: {
         tag: "technical",

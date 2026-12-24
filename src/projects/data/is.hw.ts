@@ -15,7 +15,6 @@ const project: Project = {
         domain: "hw.is",
         kind: "docker",
         provider: "hetzner",
-        tracking: false,
     },
     display: {
         tag: "technical",

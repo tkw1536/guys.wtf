@@ -17,7 +17,6 @@ const project: Project = {
         domain: "base64.everyone.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: true,
     },
     display: {
         tag: "technical",

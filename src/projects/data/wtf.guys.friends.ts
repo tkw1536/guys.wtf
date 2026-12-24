@@ -19,7 +19,6 @@ const project: Project = {
         domain: "friends.guys.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: false,
     },
     display: {
         tag: "technical",

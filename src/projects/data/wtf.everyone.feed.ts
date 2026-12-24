@@ -15,7 +15,6 @@ const project: Project = {
         domain: "feed.everyone.wtf",
         kind: "docker",
         provider: "other",
-        tracking: false,
     },
     display: {
         tag: "index",

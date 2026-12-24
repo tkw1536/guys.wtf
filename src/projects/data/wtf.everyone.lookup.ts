@@ -19,7 +19,6 @@ const project: Project = {
         domain: "lookup.everyone.wtf",
         kind: "static",
         provider: "ghpages",
-        tracking: true,
     },
     display: {
         tag: "technical",

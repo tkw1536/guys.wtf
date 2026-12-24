@@ -14,7 +14,6 @@ const project: Project = {
         domain: "getrecd.guys.wtf",
         kind: "docker",
         provider: "hetzner",
-        tracking: false,
     },
     display: {
         tag: "index",

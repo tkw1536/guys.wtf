@@ -17,7 +17,6 @@ const project: Project = {
         domain: "tkw01536.de",
         kind: "static",
         provider: "ghpages",
-        tracking: true,
     },
 }
 
