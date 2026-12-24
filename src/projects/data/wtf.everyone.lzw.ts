@@ -8,10 +8,8 @@ const project: Project = {
     git: "https://github.com/tkw1536/lzw.everyone.wtf",
     implementation: {
         language: "typescript",
-        framework: "nextjs",
+        framework: "vite",
         features: {
-            usingShared: false,
-            env: false,
             darkmode: false,
         },
     },
